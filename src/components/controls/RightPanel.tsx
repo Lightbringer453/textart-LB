@@ -19,7 +19,7 @@ export const RightPanel: React.FC = () => {
   const { settings, updateSettings } = useEditorStore();
 
   return (
-    <aside className="w-full lg:w-80 border-t lg:border-t-0 lg:border-l border-zinc-800 bg-zinc-900/40 flex flex-col shrink-0 overflow-y-auto">
+    <aside className="w-full lg:w-80 border-t lg:border-t-0 lg:border-l border-zinc-800 bg-zinc-900/40 flex flex-col shrink-0 lg:overflow-y-auto pb-6 lg:pb-0">
       <div className="p-4 border-b border-zinc-800">
         <label className="text-xs font-semibold uppercase tracking-wider text-zinc-400 block mb-2.5">
           Dönüşüm Modu
@@ -45,7 +45,7 @@ export const RightPanel: React.FC = () => {
         </div>
       </div>
 
-      <div className="p-4 flex-1 overflow-y-auto">
+      <div className="p-4 lg:flex-1 lg:overflow-y-auto">
         {settings.mode === 'ascii' && <AsciiControls />}
         {settings.mode === 'text' && <TextControls />}
         {settings.mode === 'symbol' && <SymbolControls />}
